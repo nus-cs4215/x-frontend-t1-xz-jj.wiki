@@ -43,13 +43,9 @@ To make the SICPy Academy experience more immersive, fine-grained linting is nec
 However, due to time constraints, we omit that for the time being. More details on that can be found [here](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/wiki/TODOs). 
 
 ## Good to Know
-The initial `x-frontend` repository provided is a deeply watered down version of the `cadet-frontend` where variant/ sublanguage switching simply does not work due to the removal of the callback `endClearContext` in `src/commons/sagas/WorkspaceSaga.ts`.
+The initial `x-frontend` repository provided is a deeply watered down version of the `cadet-frontend` where variant/ sublanguage switching does not work due to the removal of the callback `endClearContext` in `src/commons/sagas/WorkspaceSaga.ts`.
 
 Re-introducing this method is non-trivial as it involves a series of changes that has to be made throughout the project in order to satisfy all the necessary dependencies/ parameters. 
 
-As a reference, the relevant changes required can be found under this [commit](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/commit/25166f78f435048817352bc6dd3e8b1ffeca8243).
-
-
-
-
+As a point of reference, the relevant changes required can be found under this [commit](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/commit/25166f78f435048817352bc6dd3e8b1ffeca8243).
 
