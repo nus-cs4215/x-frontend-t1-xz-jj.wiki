@@ -1,5 +1,9 @@
 This document describes the list of future extensions that can be done for SICPy Academy's `x-frontend`.
 
+### Table of Contents
+
+[Linting](##linting)
+
 ## Linting
 The current linting functionalities are relatively basic as we rely on the available implementation that came with React-Ace. 
 
