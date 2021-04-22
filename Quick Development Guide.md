@@ -3,15 +3,15 @@ This is intended as a quick development reference on how to extend x-frontend wi
 In this project, we extend x-frontend to support our series of sublanguages of **SICPy**.
 
 ### Table of Contents
-[Set Up](##set-up) 
+[Set Up](#set-up) 
 
-[Program Entry Point](##program-entry-point)
+[Program Entry Point](#program-entry-point)
 
-[Adding New Variants/ Sublanguages](##adding-variants)
+[Adding New Variants/ Sublanguages](#adding-new-variants)
 
-[Linting](##linting)
+[Linting](#linting)
 
-[Good to Know](##good-to-know)
+[Good to Know](#good-to-know)
 
 ## Set Up
 Refer to [README.md](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/blob/master/README.md) to get things up and ready.
@@ -21,7 +21,7 @@ User input from the playground is received by the method `call_variant`, under `
 
 This is where `x-frontend` hands over the program over to `x-slang` via the method `runInContext`, more details on that will be discussed in `x-slang`'s documentation. 
 
-## Adding New Variants/ Sublanguages
+## Adding New Variants
 Here, we treat the sublanguages as different variants instead of chapters as what is implemented in the `cadet-frontend` for Source Academy.
 
 To introduce new variants/ sublanguages to this project, please see `src/commons/application/ApplicationTypes.ts`. 
