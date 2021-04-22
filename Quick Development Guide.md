@@ -49,3 +49,5 @@ Re-introducing this method is non-trivial as it involves a series of changes tha
 
 As a point of reference, the relevant changes required can be found under this [commit](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/commit/25166f78f435048817352bc6dd3e8b1ffeca8243).
 
+In addition, `public/index.html` contains the import for scripts for Pyodide.js which acts as the Python backend for the project. See [here](https://github.com/nus-cs4215/x-slang-t1-xz-jj/wiki/Pyodide).
+
