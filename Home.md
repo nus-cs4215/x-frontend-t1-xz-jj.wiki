@@ -6,6 +6,8 @@ For more details on `x-slang` (core of the project), please refer to [x-slang's 
 
 To get started, check out the [Quick Development Guide](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/wiki/Quick-Development-Guide).
 
+You can now access SICPy [here](http://174.138.16.102:8000)!
+
 SICPy Academy is a work-in-progress.
 For TODOs/ issues related to the frontend, checkout [TODOs.md](https://github.com/nus-cs4215/x-frontend-t1-xz-jj/wiki/TODOs).
 
